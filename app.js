@@ -331,7 +331,7 @@
           ${progressDots(order.length, round, done)}
           <div class="leo-row">${leoSvg()}
             <button class="big-btn play" id="play">🔊<small>nach eng Kéier</small></button></div>
-          <div class="choices">${opts.map(o => `<button class="choice" data-id="${o.id}">${o.pic}</button>`).join("")}</div>
+          <div class="choices">${opts.map(o => `<button class="choice" data-id="${o.id}"><span class="cpic">${o.pic}</span><span class="pt">${o.pt}</span></button>`).join("")}</div>
         </div>`));
       $("#play").onclick = () => speak(target);
       screen.querySelectorAll(".choice").forEach(b => (b.onclick = async () => {

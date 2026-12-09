@@ -15,7 +15,7 @@ Für jedes Thema gibt es 3 Übungen:
 | 👂 **Lauschteren** | Ein Wort hören und aus 4 Bildern das richtige antippen (8 Runden) |
 | 🎤 **Nosoen** | Wort hören, sich selbst aufnehmen, die eigene Aufnahme und Leo vergleichen, dann selbst bewerten (😊 Gutt! / 🔁 Nach eng Kéier) |
 
-* **🇵🇹-Knopf** (oben rechts): blendet portugiesische Übersetzungen und eine Anleitung ein oder aus.
+* **Portugiesisch** steht immer klein unter jedem Bild und Ausdruck. Der **🇵🇹-Knopf** (oben rechts) blendet zusätzlich eine Anleitung auf Portugiesisch ein.
 * **Sterne** (bis zu 3 pro Übung) werden nur auf dem Tablet gespeichert. Es gibt kein Konto und keine Datenübertragung.
 * Die Sprachaufnahmen bleiben im Arbeitsspeicher und werden **nicht** gespeichert oder verschickt.
 
