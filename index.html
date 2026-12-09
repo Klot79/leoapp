@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="lb">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+  <title>Léiere mam Leo</title>
+  <meta name="theme-color" content="#e53935">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Leo">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/leo.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icons/leo-192.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <button id="btn-back" class="round-btn" aria-label="Zréck / Voltar" hidden>⬅️</button>
+    <div class="title" id="title">Léiere mam Leo</div>
+    <div class="stars-total" id="stars-total" aria-label="Stären">⭐ 0</div>
+    <button id="btn-help" class="round-btn help" aria-label="Ajuda em português">🇵🇹</button>
+  </header>
+
+  <main id="screen"></main>
+
+  <div id="helpbox" class="helpbox" hidden></div>
+  <div id="toast" class="toast" hidden></div>
+
+  <template id="tpl-leo">
+    <svg class="leo" viewBox="0 0 120 120" aria-hidden="true">
+      <g class="mane">
+        <circle cx="60" cy="60" r="52" fill="#e53935"/>
+        <g fill="#c62828">
+          <circle cx="60" cy="10" r="12"/><circle cx="96" cy="24" r="12"/><circle cx="110" cy="60" r="12"/>
+          <circle cx="96" cy="96" r="12"/><circle cx="60" cy="110" r="12"/><circle cx="24" cy="96" r="12"/>
+          <circle cx="10" cy="60" r="12"/><circle cx="24" cy="24" r="12"/>
+        </g>
+      </g>
+      <circle cx="60" cy="62" r="36" fill="#ffcc80"/>
+      <circle cx="32" cy="34" r="9" fill="#ffcc80"/><circle cx="88" cy="34" r="9" fill="#ffcc80"/>
+      <circle cx="32" cy="34" r="4" fill="#f48fb1"/><circle cx="88" cy="34" r="4" fill="#f48fb1"/>
+      <g class="eyes" fill="#3e2723">
+        <ellipse cx="46" cy="56" rx="5" ry="6"/><ellipse cx="74" cy="56" rx="5" ry="6"/>
+      </g>
+      <circle cx="48" cy="54" r="1.8" fill="#fff"/><circle cx="76" cy="54" r="1.8" fill="#fff"/>
+      <circle cx="40" cy="70" r="5" fill="#ffab91" opacity=".7"/><circle cx="80" cy="70" r="5" fill="#ffab91" opacity=".7"/>
+      <path d="M54 66 h12 l-6 7 z" fill="#5d4037"/>
+      <path class="mouth" d="M50 76 q10 10 20 0" stroke="#5d4037" stroke-width="3" fill="none" stroke-linecap="round"/>
+    </svg>
+  </template>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

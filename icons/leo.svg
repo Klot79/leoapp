@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-6 -6 132 132"><rect x="-6" y="-6" width="132" height="132" rx="26" fill="#fff8f0"/>
+      <g class="mane">
+        <circle cx="60" cy="60" r="52" fill="#e53935"/>
+        <g fill="#c62828">
+          <circle cx="60" cy="10" r="12"/><circle cx="96" cy="24" r="12"/><circle cx="110" cy="60" r="12"/>
+          <circle cx="96" cy="96" r="12"/><circle cx="60" cy="110" r="12"/><circle cx="24" cy="96" r="12"/>
+          <circle cx="10" cy="60" r="12"/><circle cx="24" cy="24" r="12"/>
+        </g>
+      </g>
+      <circle cx="60" cy="62" r="36" fill="#ffcc80"/>
+      <circle cx="32" cy="34" r="9" fill="#ffcc80"/><circle cx="88" cy="34" r="9" fill="#ffcc80"/>
+      <circle cx="32" cy="34" r="4" fill="#f48fb1"/><circle cx="88" cy="34" r="4" fill="#f48fb1"/>
+      <g class="eyes" fill="#3e2723">
+        <ellipse cx="46" cy="56" rx="5" ry="6"/><ellipse cx="74" cy="56" rx="5" ry="6"/>
+      </g>
+      <circle cx="48" cy="54" r="1.8" fill="#fff"/><circle cx="76" cy="54" r="1.8" fill="#fff"/>
+      <circle cx="40" cy="70" r="5" fill="#ffab91" opacity=".7"/><circle cx="80" cy="70" r="5" fill="#ffab91" opacity=".7"/>
+      <path d="M54 66 h12 l-6 7 z" fill="#5d4037"/>
+      <path class="mouth" d="M50 76 q10 10 20 0" stroke="#5d4037" stroke-width="3" fill="none" stroke-linecap="round"/>
+    </svg>
